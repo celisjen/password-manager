@@ -1,0 +1,9 @@
+vault.db
+salt.bin
+*.db
+*.bin
+__pycache__/
+.idea/
+*.pyc
+.env
+venv/
